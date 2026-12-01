@@ -14,19 +14,21 @@ public class Teleop extends OpMode {
     private DcMotor rightBack;
     private DcMotor outtakemotor;
     private DcMotor intakemotor;
+    private DcMotor feeder;
     private static final double TRIGGER_THRESHOLD = 0.5;
 
     @Override
     public void init() {
-        leftFront = hardwareMap.get(DcMotor.class, "left_front");
-        rightFront = hardwareMap.get(DcMotor.class, "right_front");
-        leftBack = hardwareMap.get(DcMotor.class, "left_back");
-        rightBack = hardwareMap.get(DcMotor.class, "right_back");
-        outtakemotor = hardwareMap.get(DcMotor.class, "out-take");
-        intakemotor = hardwareMap.get(DcMotor.class, "in-take");
+        //leftFront = hardwareMap.get(DcMotor.class, "left_front");
+        //rightFront = hardwareMap.get(DcMotor.class, "right_front");
+        //leftBack = hardwareMap.get(DcMotor.class, "left_back");
+        rightBack = hardwareMap.get(DcMotor.class, "backright");
+        outtakemotor = hardwareMap.get(DcMotor.class, "shooter");
+        intakemotor = hardwareMap.get(DcMotor.class, "intake");
+        feeder = hardwareMap.get(DcMotor.class, "feeder");
 
-        leftFront.setDirection(DcMotor.Direction.REVERSE);
-        leftBack.setDirection(DcMotor.Direction.REVERSE);
+        //leftFront.setDirection(DcMotor.Direction.REVERSE);
+        //leftBack.setDirection(DcMotor.Direction.REVERSE);
     }
 
     @Override
